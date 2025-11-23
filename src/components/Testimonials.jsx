@@ -11,7 +11,7 @@ const TestimonialCard = ({ testimonial, index }) => {
   return (
     <div 
       ref={cardRef}
-      className={`bg-white p-8 rounded-lg shadow-sm flex flex-col card-hover fade-in-up ${cardVisible ? 'visible' : ''}`}
+      className={`bg-white p-6 rounded-lg shadow-sm flex flex-col card-hover fade-in-up ${cardVisible ? 'visible' : ''}`}
       style={{ transitionDelay: `${index * 0.15}s` }}
     >
       <div className="flex mb-4">
@@ -43,7 +43,7 @@ const Testimonials = () => {
       text: '"Recomendo com toda certeza, excelente no que faz 💕"',
       name: 'Mariana S.',
       role: 'Paciente de Clareamento',
-      image: 'http://static.photos/people/100x100/3',
+      image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face',
     },
     {
       text: `"Boa tarde ✨🌻✨\n\nAlém de cuidar da minha saúde bucal, também cuida da minha autoestima. Sou feliz com o atendimento e serviços.\n\nExcelente atendimento, principalmente por parte da Dra. Greyce. Excelente serviço, por conta dela meu sorriso me orna melhor. Só tenho a agradecer🌻🌸🌻"`,
@@ -57,11 +57,17 @@ const Testimonials = () => {
       role: 'Paciente de Implantes',
       image: 'http://static.photos/people/100x100/2',
     },
+    {
+      text: `"Doutora, eu não poderia deixar de vir aqui agradecer e elogiar o seu trabalho maravilhoso! As facetas ficaram simplesmente perfeitas, muito além do que eu imaginava. Resultado impecável! Ficaram perfeitas e supernaturais. Parabéns pelo talento e dedicação, doutora! 😍👏\n\nAgora o próximo será o maridão🥰❤️🙌🏻"`,
+      name: 'Paciente',
+      role: 'Paciente de Facetas',
+      image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face',
+    },
   ]
 
   return (
     <section id="depoimentos" className="py-20 px-6 bg-[#f9f9f9]">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 
             ref={titleRef}
@@ -78,7 +84,7 @@ const Testimonials = () => {
             transformar o sorriso — e a autoestima.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 lg:gap-8">
           {testimonials.map((testimonial, index) => (
             <TestimonialCard key={index} testimonial={testimonial} index={index} />
           ))}
