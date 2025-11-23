@@ -171,8 +171,8 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold">Horário de Atendimento</h4>
                   <p className="text-gray-600">
-                    Segunda a Sexta: 8h às 18h<br />
-                    Sábado: 8h às 12h
+                    Segunda a Sexta: 8:30 às 18:30<br />
+                    Sábado: 8:30 às 12:30
                   </p>
                 </div>
               </div>
