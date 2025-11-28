@@ -59,24 +59,24 @@ const getDeviceInfo = (userAgent) => {
 // Mapeamento dos IDs dos campos do Google Forms
 // IDs identificados do Google Form
 const GOOGLE_FORM_FIELD_IDS = {
-  name: import.meta.env.VITE_GOOGLE_FORM_FIELD_NAME || 'entry.562391619',
-  email: import.meta.env.VITE_GOOGLE_FORM_FIELD_EMAIL || 'entry.1888026088',
-  phone: import.meta.env.VITE_GOOGLE_FORM_FIELD_PHONE || 'entry.180790378',
-  service: import.meta.env.VITE_GOOGLE_FORM_FIELD_SERVICE || 'entry.924624383',
-  message: import.meta.env.VITE_GOOGLE_FORM_FIELD_MESSAGE || 'entry.1892910264',
-  source: import.meta.env.VITE_GOOGLE_FORM_FIELD_SOURCE || 'entry.1152480434', // Origem (form/whatsapp)
-  utm_source: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_SOURCE || 'entry.1867724754',
-  utm_medium: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_MEDIUM || 'entry.1705050551',
-  utm_campaign: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_CAMPAIGN || 'entry.1158524913',
-  utm_term: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_TERM || 'entry.XXXXXXX',
-  utm_content: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_CONTENT || 'entry.558166395',
-  gclid: import.meta.env.VITE_GOOGLE_FORM_FIELD_GCLID || 'entry.1445863939',
-  fbclid: import.meta.env.VITE_GOOGLE_FORM_FIELD_FBCLID || 'entry.1729916751',
-  referrer: import.meta.env.VITE_GOOGLE_FORM_FIELD_REFERRER || 'entry.542227015',
-  landing_page: import.meta.env.VITE_GOOGLE_FORM_FIELD_LANDING_PAGE || 'entry.1276899067',
-  timestamp: import.meta.env.VITE_GOOGLE_FORM_FIELD_TIMESTAMP || 'entry.1012754922',
-  user_agent: import.meta.env.VITE_GOOGLE_FORM_FIELD_USER_AGENT || 'entry.711733337',
-  device_info: import.meta.env.VITE_GOOGLE_FORM_FIELD_DEVICE_INFO || 'entry.1072375861',
+  name: import.meta.env.VITE_GOOGLE_FORM_FIELD_NAME || 'entry.579502644',
+  email: import.meta.env.VITE_GOOGLE_FORM_FIELD_EMAIL || 'entry.1563772331',
+  phone: import.meta.env.VITE_GOOGLE_FORM_FIELD_PHONE || 'entry.735481546',
+  service: import.meta.env.VITE_GOOGLE_FORM_FIELD_SERVICE || 'entry.797717274',
+  message: import.meta.env.VITE_GOOGLE_FORM_FIELD_MESSAGE || 'entry.1984998120',
+  source: import.meta.env.VITE_GOOGLE_FORM_FIELD_SOURCE || 'entry.1727155709', // Origem (form/whatsapp)
+  utm_source: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_SOURCE || 'entry.1345644630',
+  utm_medium: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_MEDIUM || 'entry.614770001',
+  utm_campaign: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_CAMPAIGN || 'entry.255473266',
+  utm_term: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_TERM || 'entry.XXXXXXX', // Campo não presente no formulário
+  utm_content: import.meta.env.VITE_GOOGLE_FORM_FIELD_UTM_CONTENT || 'entry.1711998399',
+  gclid: import.meta.env.VITE_GOOGLE_FORM_FIELD_GCLID || 'entry.864043970',
+  fbclid: import.meta.env.VITE_GOOGLE_FORM_FIELD_FBCLID || 'entry.1529664859',
+  referrer: import.meta.env.VITE_GOOGLE_FORM_FIELD_REFERRER || 'entry.1803182096',
+  landing_page: import.meta.env.VITE_GOOGLE_FORM_FIELD_LANDING_PAGE || 'entry.1953467462',
+  timestamp: import.meta.env.VITE_GOOGLE_FORM_FIELD_TIMESTAMP || 'entry.1521130790',
+  user_agent: import.meta.env.VITE_GOOGLE_FORM_FIELD_USER_AGENT || 'entry.1879549516',
+  device_info: import.meta.env.VITE_GOOGLE_FORM_FIELD_DEVICE_INFO || 'entry.1743151491',
 }
 
 // Função para enviar dados para Google Forms ocultamente
